@@ -17,14 +17,16 @@ web/              → Next.js 16 frontend (React 19, Tailwind CSS 4)
 
 This repo deploys the static site to GitHub Pages via the `gh-pages` branch.
 
-Sensitive directories (`.planning/`, `.claude/`) are excluded via `.gitignore` and never committed here.
-`.planning/` is a **nested git repository** of its own, pushed to the private repo
-`patrickclery/awesomer-planning` — it is not a submodule, and this repo has no `.gitmodules`.
+`.claude/` is excluded via `.gitignore` and never committed here.
+`.planning/` (OpenGSD planning) is a **git submodule** pointing at the private repo
+`patrickclery/awesomer-planning`. This public repo only records the submodule URL and the commit it
+points to; the planning content stays private. Clone with `git clone --recurse-submodules`, or run
+`git submodule update --init` after a plain clone (it needs access to the private repo; without it,
+`.planning/` stays empty and nothing else breaks). Commit and push planning changes inside
+`.planning/` first, then commit the updated pointer here if you want main to track it.
 The legacy design docs that used to live in `docs/plans/` and `docs/superpowers/plans/` now live
-in `.planning/legacy/`. Two consequences worth knowing: never run a GSD command with a working
-directory inside `.planning/` (root detection stops at the nested `.git`), and never run a bare
-`git clean -xfd` here (`-x` sweeps ignored paths and would delete the nested repo) — use
-`git clean -xfd -e .planning -e .claude`.
+in `.planning/legacy/`. Never run a GSD command with a working directory inside `.planning/`
+(root detection stops at the submodule's `.git`).
 
 ## Common Commands
 

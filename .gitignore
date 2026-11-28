@@ -38,7 +38,7 @@ web/out/
 .worktrees/
 
 # Private/editor config (excluded from public repo)
-.planning/
+# .planning/ is a submodule of the private repo patrickclery/awesomer-planning
 .claude/
 .taskmaster/
 .cursor/
