@@ -1,6 +1,7 @@
 import { Star, BookMarked, Clock, List } from 'lucide-react';
 import { GitHubIcon } from '@/components/github-icon';
 import { relativeTime } from '@/lib/relative-time';
+import { AsciiArt } from '@/components/ascii-art';
 import { generateAsciiBanner, displayName } from '@/lib/ascii-banner';
 
 interface HomeInfoCardProps {
@@ -30,7 +31,7 @@ export function HomeInfoCard({
   lastCommitAt
 }: HomeInfoCardProps) {
   const listName = displayName('awesomer');
-  const { text: asciiText, fontSize } = generateAsciiBanner('awesomer');
+  const { text: asciiText } = generateAsciiBanner('awesomer');
   const friendlyTime = relativeTime(lastCommitAt);
   const headingId = 'home-info-awesomer-name';
 
@@ -47,13 +48,7 @@ export function HomeInfoCard({
         <div className="md:col-span-2 min-w-0">
           {/* Desktop figlet */}
           <div className="hidden sm:block overflow-hidden mb-3">
-            <pre
-              className="ascii-art text-accent"
-              style={{ fontSize: `${fontSize}px` }}
-              aria-hidden="true"
-            >
-              {asciiText}
-            </pre>
+            <AsciiArt text={asciiText} className="text-accent" />
           </div>
 
           {/* Mobile fallback — plain bold text instead of figlet */}

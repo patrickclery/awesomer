@@ -1,3 +1,4 @@
+import { AsciiArt } from '@/components/ascii-art';
 import { generateAsciiBanner, displayName } from '@/lib/ascii-banner';
 
 interface AsciiBannerProps {
@@ -7,18 +8,13 @@ interface AsciiBannerProps {
 }
 
 export function AsciiBanner({ listName, githubRepo, description }: AsciiBannerProps) {
-  const { text, fontSize } = generateAsciiBanner(listName);
+  const { text } = generateAsciiBanner(listName);
 
   return (
     <div className="mb-8">
       {/* ASCII banner — desktop */}
       <div className="hidden sm:block mb-3 overflow-hidden">
-        <pre
-          className="ascii-art text-accent glow-intense"
-          style={{ fontSize: `${fontSize}px` }}
-        >
-          {text}
-        </pre>
+        <AsciiArt text={text} className="text-accent glow-intense" />
       </div>
 
       {/* Mobile fallback */}

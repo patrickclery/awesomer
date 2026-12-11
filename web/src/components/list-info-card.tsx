@@ -2,6 +2,7 @@ import { Star, BookMarked, Clock } from 'lucide-react';
 import { GitHubIcon } from '@/components/github-icon';
 import { cleanDescription } from '@/lib/text';
 import { relativeTime } from '@/lib/relative-time';
+import { AsciiArt } from '@/components/ascii-art';
 import { generateAsciiBanner, displayName } from '@/lib/ascii-banner';
 
 interface ListInfoCardProps {
@@ -35,7 +36,7 @@ export function ListInfoCard({ list }: ListInfoCardProps) {
   const ghLabel = `${name} on GitHub`;
   const headingId = `list-info-${slug}-name`;
 
-  const { text: asciiText, fontSize } = generateAsciiBanner(name);
+  const { text: asciiText } = generateAsciiBanner(name);
 
   return (
     <section
@@ -50,13 +51,7 @@ export function ListInfoCard({ list }: ListInfoCardProps) {
         <div className="md:col-span-2 min-w-0">
           {/* Desktop figlet */}
           <div className="hidden sm:block overflow-hidden mb-3">
-            <pre
-              className="ascii-art text-accent"
-              style={{ fontSize: `${fontSize}px` }}
-              aria-hidden="true"
-            >
-              {asciiText}
-            </pre>
+            <AsciiArt text={asciiText} className="text-accent" />
           </div>
 
           {/* Mobile fallback — plain bold text instead of figlet */}
