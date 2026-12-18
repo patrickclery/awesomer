@@ -24,64 +24,64 @@
 
 | Stars | 7d | 30d | 90d |
 |-------|----|-----|-----|
-| 554,527 | +3,305 | +15,773 | +46,832 |
+| 554,713 | +3,491 | +15,959 | +47,018 |
 
 ## Top 10 Trending Repos
 
 | # | Repo | List | Stars | 7d |
 |---|------|------|-------|----|
-| 1 | [orca](https://github.com/patrickclery/awesomer/blob/gh-pages/r/stablyai~orca.md) | [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | 193,481 | +17,194 |
-| 2 | [hyperframes](https://github.com/patrickclery/awesomer/blob/gh-pages/r/heygen-com~hyperframes.md) | [awesome-agent-skills](https://github.com/patrickclery/awesomer/blob/gh-pages/l/agent-skills.md) | 109,858 | +11,100 |
-| 3 | [t3code](https://github.com/patrickclery/awesomer/blob/gh-pages/r/pingdotgg~t3code.md) | [Awesome local LLM](https://github.com/patrickclery/awesomer/blob/gh-pages/l/local-llm.md) | 104,391 | +7,097 |
-| 4 | [rea](https://github.com/patrickclery/awesomer/blob/gh-pages/r/morluto~rea.md) | [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | 503,476 | +6,738 |
-| 5 | [skills](https://github.com/patrickclery/awesomer/blob/gh-pages/r/mattpocock~skills.md) | [awesome-agent-skills](https://github.com/patrickclery/awesomer/blob/gh-pages/l/agent-skills.md) | 351,423 | +6,325 |
-| 6 | [ponytail](https://github.com/patrickclery/awesomer/blob/gh-pages/r/dietrichgebert~ponytail.md) | [awesome-agent-skills](https://github.com/patrickclery/awesomer/blob/gh-pages/l/agent-skills.md) | 215,736 | +6,158 |
-| 7 | [Strata](https://github.com/patrickclery/awesomer/blob/gh-pages/r/niko1221~strata.md) | [Awesome local LLM](https://github.com/patrickclery/awesomer/blob/gh-pages/l/local-llm.md) | 65,670 | +4,809 |
-| 8 | [magnitude](https://github.com/patrickclery/awesomer/blob/gh-pages/r/magnitudedev~magnitude.md) | [Awesome local LLM](https://github.com/patrickclery/awesomer/blob/gh-pages/l/local-llm.md) | 22,030 | +4,256 |
-| 9 | [archify](https://github.com/patrickclery/awesomer/blob/gh-pages/r/tt-a1i~archify.md) | [awesome-claude-code](https://github.com/patrickclery/awesomer/blob/gh-pages/l/claude-code.md) | 112,029 | +3,905 |
-| 10 | [hindsight](https://github.com/patrickclery/awesomer/blob/gh-pages/r/vectorize-io~hindsight.md) | [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | 74,685 | +3,770 |
+| 1 | [orca](https://github.com/patrickclery/awesomer/blob/gh-pages/r/stablyai~orca.md) | [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | 194,216 | +17,929 |
+| 2 | [hyperframes](https://github.com/patrickclery/awesomer/blob/gh-pages/r/heygen-com~hyperframes.md) | [awesome-agent-skills](https://github.com/patrickclery/awesomer/blob/gh-pages/l/agent-skills.md) | 110,052 | +11,294 |
+| 3 | [t3code](https://github.com/patrickclery/awesomer/blob/gh-pages/r/pingdotgg~t3code.md) | [Awesome local LLM](https://github.com/patrickclery/awesomer/blob/gh-pages/l/local-llm.md) | 104,739 | +7,445 |
+| 4 | [rea](https://github.com/patrickclery/awesomer/blob/gh-pages/r/morluto~rea.md) | [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | 503,835 | +7,097 |
+| 5 | [skills](https://github.com/patrickclery/awesomer/blob/gh-pages/r/mattpocock~skills.md) | [awesome-agent-skills](https://github.com/patrickclery/awesomer/blob/gh-pages/l/agent-skills.md) | 351,881 | +6,783 |
+| 6 | [ponytail](https://github.com/patrickclery/awesomer/blob/gh-pages/r/dietrichgebert~ponytail.md) | [awesome-agent-skills](https://github.com/patrickclery/awesomer/blob/gh-pages/l/agent-skills.md) | 215,947 | +6,369 |
+| 7 | [Strata](https://github.com/patrickclery/awesomer/blob/gh-pages/r/niko1221~strata.md) | [Awesome local LLM](https://github.com/patrickclery/awesomer/blob/gh-pages/l/local-llm.md) | 65,857 | +4,996 |
+| 8 | [magnitude](https://github.com/patrickclery/awesomer/blob/gh-pages/r/magnitudedev~magnitude.md) | [Awesome local LLM](https://github.com/patrickclery/awesomer/blob/gh-pages/l/local-llm.md) | 22,213 | +4,439 |
+| 9 | [archify](https://github.com/patrickclery/awesomer/blob/gh-pages/r/tt-a1i~archify.md) | [awesome-claude-code](https://github.com/patrickclery/awesomer/blob/gh-pages/l/claude-code.md) | 112,118 | +3,994 |
+| 10 | [hindsight](https://github.com/patrickclery/awesomer/blob/gh-pages/r/vectorize-io~hindsight.md) | [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | 74,802 | +3,887 |
 
 ## All Awesome Lists
 
 | List | Description | Stars | 7d |
 |------|-------------|-------|----|
-| [awesome](https://github.com/patrickclery/awesomer/blob/gh-pages/l/awesome.md) | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chan | 554,527 | +3,305 |
-| [awesome-selfhosted](https://github.com/patrickclery/awesomer/blob/gh-pages/l/selfhosted.md) | A list of Free Software network services and web applications which can be hosted on your own servers | 347,318 | +1,920 |
-| [awesome-mac](https://github.com/patrickclery/awesomer/blob/gh-pages/l/mac.md) |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different ca | 121,223 | +471 |
-| [awesome-claude-code](https://github.com/patrickclery/awesomer/blob/gh-pages/l/claude-code.md) | A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion | 60,273 | +403 |
-| [awesome-claude-skills](https://github.com/patrickclery/awesomer/blob/gh-pages/l/claude-skills.md) | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows | 81,840 | +369 |
-| [awesome-mcp-servers](https://github.com/patrickclery/awesomer/blob/gh-pages/l/mcp-servers.md) | A collection of MCP servers. | 99,330 | +275 |
-| [awesome-agent-skills](https://github.com/patrickclery/awesomer/blob/gh-pages/l/agent-skills.md) | Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible wit | 38,205 | +198 |
-| [awesome-osint](https://github.com/patrickclery/awesomer/blob/gh-pages/l/osint.md) | 😱 A curated list of amazingly awesome OSINT | 31,970 | +191 |
-| [awesome-github-profile-readme](https://github.com/patrickclery/awesomer/blob/gh-pages/l/github-profile-readme.md) | 😎 A curated list of awesome GitHub Profile which updates in real time  | 31,846 | +85 |
-| [Awesome AI Agents](https://github.com/patrickclery/awesomer/blob/gh-pages/l/ai-agents.md) | A list of AI autonomous agents | 31,380 | +85 |
-| [awesome-nodejs](https://github.com/patrickclery/awesomer/blob/gh-pages/l/nodejs.md) | ⚡ Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSE | 67,839 | +59 |
+| [awesome](https://github.com/patrickclery/awesomer/blob/gh-pages/l/awesome.md) | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chan | 554,713 | +3,491 |
+| [awesome-selfhosted](https://github.com/patrickclery/awesomer/blob/gh-pages/l/selfhosted.md) | A list of Free Software network services and web applications which can be hosted on your own servers | 347,459 | +2,061 |
+| [awesome-mac](https://github.com/patrickclery/awesomer/blob/gh-pages/l/mac.md) |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different ca | 121,247 | +495 |
+| [awesome-claude-code](https://github.com/patrickclery/awesomer/blob/gh-pages/l/claude-code.md) | A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion | 60,294 | +424 |
+| [awesome-claude-skills](https://github.com/patrickclery/awesomer/blob/gh-pages/l/claude-skills.md) | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows | 81,863 | +392 |
+| [awesome-mcp-servers](https://github.com/patrickclery/awesomer/blob/gh-pages/l/mcp-servers.md) | A collection of MCP servers. | 99,344 | +289 |
+| [awesome-agent-skills](https://github.com/patrickclery/awesomer/blob/gh-pages/l/agent-skills.md) | Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible wit | 38,214 | +207 |
+| [awesome-osint](https://github.com/patrickclery/awesomer/blob/gh-pages/l/osint.md) | 😱 A curated list of amazingly awesome OSINT | 31,982 | +203 |
+| [Awesome AI Agents](https://github.com/patrickclery/awesomer/blob/gh-pages/l/ai-agents.md) | A list of AI autonomous agents | 31,386 | +91 |
+| [awesome-github-profile-readme](https://github.com/patrickclery/awesomer/blob/gh-pages/l/github-profile-readme.md) | 😎 A curated list of awesome GitHub Profile which updates in real time  | 31,852 | +91 |
+| [awesome-nodejs](https://github.com/patrickclery/awesomer/blob/gh-pages/l/nodejs.md) | ⚡ Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSE | 67,842 | +62 |
+| [awesome-actions](https://github.com/patrickclery/awesomer/blob/gh-pages/l/actions.md) | A curated list of awesome actions to use on GitHub | 28,538 | +31 |
 | [awesome-cto](https://github.com/patrickclery/awesomer/blob/gh-pages/l/cto.md) | A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups | 35,875 | +30 |
-| [awesome-actions](https://github.com/patrickclery/awesomer/blob/gh-pages/l/actions.md) | A curated list of awesome actions to use on GitHub | 28,536 | +29 |
 | [awesome-docker](https://github.com/patrickclery/awesomer/blob/gh-pages/l/docker.md) | 🐳 A curated list of Docker resources and projects | 37,395 | +29 |
-| [awesome-machine-learning](https://github.com/patrickclery/awesomer/blob/gh-pages/l/machine-learning.md) | A curated list of awesome Machine Learning frameworks, libraries and software. | 75,022 | +27 |
-| [awesome-shell](https://github.com/patrickclery/awesomer/blob/gh-pages/l/shell.md) | A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php. | 38,121 | +27 |
+| [awesome-machine-learning](https://github.com/patrickclery/awesomer/blob/gh-pages/l/machine-learning.md) | A curated list of awesome Machine Learning frameworks, libraries and software. | 75,023 | +28 |
+| [awesome-shell](https://github.com/patrickclery/awesomer/blob/gh-pages/l/shell.md) | A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php. | 38,120 | +26 |
 | [awesome-tunneling](https://github.com/patrickclery/awesomer/blob/gh-pages/l/tunneling.md) | List of ngrok, Cloudflare Tunnel, Tailscale, and ZeroTier alternatives and other tunneling software and services. Focus  | 22,143 | +21 |
 | [Awesome local LLM](https://github.com/patrickclery/awesomer/blob/gh-pages/l/local-llm.md) | A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally | 3,153 | +21 |
 | [awesome-neovim](https://github.com/patrickclery/awesomer/blob/gh-pages/l/neovim.md) | Collections of awesome neovim plugins. | 21,674 | +19 |
 | [awesome-arr](https://github.com/patrickclery/awesomer/blob/gh-pages/l/arr.md) | A collection of *arrs and related stuff. | 4,565 | +17 |
-| [awesome-ai-in-finance](https://github.com/patrickclery/awesomer/blob/gh-pages/l/ai-in-finance.md) | 🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market. | 6,830 | +14 |
-| [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated. | 5,124 | +11 |
-| [awesome-cli-apps](https://github.com/patrickclery/awesomer/blob/gh-pages/l/cli-apps.md) | 🖥 📊 🕹 🛠 A curated list of command line apps | 20,705 | +10 |
+| [awesome-ai-in-finance](https://github.com/patrickclery/awesomer/blob/gh-pages/l/ai-in-finance.md) | 🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market. | 6,829 | +13 |
+| [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated. | 5,125 | +12 |
+| [awesome-cli-apps](https://github.com/patrickclery/awesomer/blob/gh-pages/l/cli-apps.md) | 🖥 📊 🕹 🛠 A curated list of command line apps | 20,704 | +9 |
 | [awesome-zsh-plugins](https://github.com/patrickclery/awesomer/blob/gh-pages/l/zsh-plugins.md) | A collection of ZSH frameworks, plugins, themes and tutorials. | 18,185 | +8 |
 | [awesome-vite](https://github.com/patrickclery/awesomer/blob/gh-pages/l/vite.md) | ⚡️ A curated list of awesome things related to Vite.js | 17,312 | +6 |
-| [awesome-nestjs](https://github.com/patrickclery/awesomer/blob/gh-pages/l/nestjs.md) | A curated list of awesome things related to NestJS 😎 | 13,224 | +4 |
-| [awesome-piracy](https://github.com/patrickclery/awesomer/blob/gh-pages/l/piracy.md) | A curated list of awesome warez and piracy links | 26,920 | +4 |
-| [awesome-postgres](https://github.com/patrickclery/awesomer/blob/gh-pages/l/postgres.md) | A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql | 12,208 | +4 |
-| [awesome-db-tools](https://github.com/patrickclery/awesomer/blob/gh-pages/l/db-tools.md) | Everything that makes working with databases easier | 5,384 | +3 |
-| [awesome-playwright](https://github.com/patrickclery/awesomer/blob/gh-pages/l/playwright.md) | A curated list of awesome tools, utils and projects using Playwright | 1,638 | +2 |
-| [awesome-opensource-email](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-email.md) | Awesome Opensource Email Resources | 1,252 | +2 |
+| [awesome-nestjs](https://github.com/patrickclery/awesomer/blob/gh-pages/l/nestjs.md) | A curated list of awesome things related to NestJS 😎 | 13,225 | +5 |
+| [awesome-opensource-email](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-email.md) | Awesome Opensource Email Resources | 1,253 | +3 |
+| [awesome-postgres](https://github.com/patrickclery/awesomer/blob/gh-pages/l/postgres.md) | A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql | 12,207 | +3 |
+| [awesome-ruby](https://github.com/patrickclery/awesomer/blob/gh-pages/l/ruby.md) | 💎 A collection of awesome Ruby libraries, tools, frameworks and software | 14,205 | +3 |
 | [awesome-linux-containers](https://github.com/patrickclery/awesomer/blob/gh-pages/l/linux-containers.md) | A curated list of awesome Linux Containers frameworks, libraries and software | 2,117 | +2 |
-| [awesome-ruby](https://github.com/patrickclery/awesomer/blob/gh-pages/l/ruby.md) | 💎 A collection of awesome Ruby libraries, tools, frameworks and software | 14,204 | +2 |
+| [awesome-playwright](https://github.com/patrickclery/awesomer/blob/gh-pages/l/playwright.md) | A curated list of awesome tools, utils and projects using Playwright | 1,638 | +2 |
+| [awesome-piracy](https://github.com/patrickclery/awesomer/blob/gh-pages/l/piracy.md) | A curated list of awesome warez and piracy links | 26,918 | +2 |
+| [awesome-db-tools](https://github.com/patrickclery/awesomer/blob/gh-pages/l/db-tools.md) | Everything that makes working with databases easier | 5,382 | +1 |
+| [awesome-nextjs](https://github.com/patrickclery/awesomer/blob/gh-pages/l/nextjs.md) | 📔 📚 A curated list of awesome resources : books, videos, articles about using Next.js (A minimalistic framework for un | 11,101 | +0 |
 | [Awesome Immich](https://github.com/patrickclery/awesomer/blob/gh-pages/l/immich.md) | Sites and packages for Immich | 18 | +0 |
-| [Awesome-Linux-Software](https://github.com/patrickclery/awesomer/blob/gh-pages/l/linux-software.md) | 🐧 A list of awesome Linux softwares  | 25,690 | +0 |
-| [awesome-tailwindcss](https://github.com/patrickclery/awesomer/blob/gh-pages/l/tailwindcss.md) | 😎 Awesome things related to Tailwind CSS | 15,240 | -1 |
-| [awesome-nextjs](https://github.com/patrickclery/awesomer/blob/gh-pages/l/nextjs.md) | 📔 📚 A curated list of awesome resources : books, videos, articles about using Next.js (A minimalistic framework for un | 11,099 | -2 |
+| [awesome-tailwindcss](https://github.com/patrickclery/awesomer/blob/gh-pages/l/tailwindcss.md) | 😎 Awesome things related to Tailwind CSS | 15,241 | +0 |
+| [Awesome-Linux-Software](https://github.com/patrickclery/awesomer/blob/gh-pages/l/linux-software.md) | 🐧 A list of awesome Linux softwares  | 25,689 | -1 |
 
 ---
 *Updated: 2026-12-18 | [View live site ↗](https://patrickclery.com/awesomer/)*
