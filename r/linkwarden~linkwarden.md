@@ -1,0 +1,18 @@
+# linkwarden/linkwarden
+
+> ⚡️⚡️⚡️ Self-hosted collaborative bookmark manager to collect, read, annotate, and fully preserve what matters, all in on
+
+[Home](../README.md) | [View on GitHub ↗](https://github.com/linkwarden/linkwarden) | [Live site ↗](https://patrickclery.com/awesomer/r/linkwarden~linkwarden/)
+
+## Stats
+
+| Stars | 7d | 30d | 90d | Last Commit |
+|-------|----|-----|-----|-------------|
+| 20,720 | +44 | +246 | +909 | 2026-12-18 |
+
+## Found In
+
+- [awesome-selfhosted](../l/selfhosted.md) / Bookmarks and Link Sharing
+
+---
+*Updated: 2026-12-19 | [View live site ↗](https://patrickclery.com/awesomer/r/linkwarden~linkwarden/)*

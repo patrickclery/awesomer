@@ -1,0 +1,18 @@
+# Kicamon/markdown-table-mode.nvim
+
+> A lightweight markdown format plugin like vim-table-mode but write in lua
+
+[Home](../README.md) | [View on GitHub ↗](https://github.com/Kicamon/markdown-table-mode.nvim) | [Live site ↗](https://patrickclery.com/awesomer/r/Kicamon~markdown-table-mode.nvim/)
+
+## Stats
+
+| Stars | 7d | 30d | 90d | Last Commit |
+|-------|----|-----|-----|-------------|
+| 111 | +1 | +3 | +3 | 2026-12-13 |
+
+## Found In
+
+- [awesome-neovim](../l/neovim.md) / Markdown and LaTeX
+
+---
+*Updated: 2026-12-19 | [View live site ↗](https://patrickclery.com/awesomer/r/Kicamon~markdown-table-mode.nvim/)*

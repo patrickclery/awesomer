@@ -1,0 +1,18 @@
+# intellectronica/ruler
+
+> Ruler — apply the same rules to all coding agents
+
+[Home](../README.md) | [View on GitHub ↗](https://github.com/intellectronica/ruler) | [Live site ↗](https://patrickclery.com/awesomer/r/intellectronica~ruler/)
+
+## Stats
+
+| Stars | 7d | 30d | 90d | Last Commit |
+|-------|----|-----|-----|-------------|
+| 3,026 | +7 | +36 | +93 | 2026-12-09 |
+
+## Found In
+
+- [Awesome Open Source AI](../l/opensource-ai.md) / CLI Tools & API Clients
+
+---
+*Updated: 2026-12-19 | [View live site ↗](https://patrickclery.com/awesomer/r/intellectronica~ruler/)*

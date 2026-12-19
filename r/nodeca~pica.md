@@ -1,0 +1,18 @@
+# nodeca/pica
+
+> Resize image in browser with high quality and high speed
+
+[Home](../README.md) | [View on GitHub ↗](https://github.com/nodeca/pica) | [Live site ↗](https://patrickclery.com/awesomer/r/nodeca~pica/)
+
+## Stats
+
+| Stars | 7d | 30d | 90d | Last Commit |
+|-------|----|-----|-----|-------------|
+| 4,162 | -1 | +1 | +9 | 2026-12-16 |
+
+## Found In
+
+- [awesome-nodejs](../l/nodejs.md) / Packages
+
+---
+*Updated: 2026-12-19 | [View live site ↗](https://patrickclery.com/awesomer/r/nodeca~pica/)*

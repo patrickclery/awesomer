@@ -1,0 +1,18 @@
+# adzap/validates_timeliness
+
+> Date and time validation plugin for ActiveModel and Rails.  Supports multiple ORMs and allows custom date/time formats.
+
+[Home](../README.md) | [View on GitHub ↗](https://github.com/adzap/validates_timeliness) | [Live site ↗](https://patrickclery.com/awesomer/r/adzap~validates_timeliness/)
+
+## Stats
+
+| Stars | 7d | 30d | 90d | Last Commit |
+|-------|----|-----|-----|-------------|
+| 1,613 | +0 | -2 | -2 | 2026-12-09 |
+
+## Found In
+
+- [awesome-ruby](../l/ruby.md) / Date and Time Processing
+
+---
+*Updated: 2026-12-19 | [View live site ↗](https://patrickclery.com/awesomer/r/adzap~validates_timeliness/)*
