@@ -1,0 +1,18 @@
+# Innei/nest-http-prisma-zod
+
+> A best practice for NestJS framework with using Prisma + Postgres, Socket.IO, Zod and Vitest
+
+[Home](../README.md) | [View on GitHub ↗](https://github.com/Innei/nest-http-prisma-zod) | [Live site ↗](https://patrickclery.com/awesomer/r/Innei~nest-http-prisma-zod/)
+
+## Stats
+
+| Stars | 7d | 30d | 90d | Last Commit |
+|-------|----|-----|-----|-------------|
+| 167 | +0 | -1 | -2 | 2026-12-24 |
+
+## Found In
+
+- [awesome-nestjs](../l/nestjs.md) / Resources
+
+---
+*Updated: 2026-12-26 | [View live site ↗](https://patrickclery.com/awesomer/r/Innei~nest-http-prisma-zod/)*

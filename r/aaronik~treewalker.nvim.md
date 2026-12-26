@@ -1,0 +1,18 @@
+# aaronik/Treewalker.nvim
+
+> A neovim plugin for moving around your code in a syntax tree aware manner
+
+[Home](../README.md) | [View on GitHub ↗](https://github.com/aaronik/Treewalker.nvim) | [Live site ↗](https://patrickclery.com/awesomer/r/aaronik~Treewalker.nvim/)
+
+## Stats
+
+| Stars | 7d | 30d | 90d | Last Commit |
+|-------|----|-----|-----|-------------|
+| 624 | +2 | +2 | +8 | 2026-12-12 |
+
+## Found In
+
+- [awesome-neovim](../l/neovim.md) / Motion
+
+---
+*Updated: 2026-12-26 | [View live site ↗](https://patrickclery.com/awesomer/r/aaronik~Treewalker.nvim/)*

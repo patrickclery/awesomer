@@ -1,0 +1,18 @@
+# SunnyTamang/select-undo.nvim
+
+> undo specific lines or partial selections without affecting the rest of the file
+
+[Home](../README.md) | [View on GitHub ↗](https://github.com/SunnyTamang/select-undo.nvim) | [Live site ↗](https://patrickclery.com/awesomer/r/SunnyTamang~select-undo.nvim/)
+
+## Stats
+
+| Stars | 7d | 30d | 90d | Last Commit |
+|-------|----|-----|-----|-------------|
+| 129 | +1 | +2 | +2 | 2026-07-05 |
+
+## Found In
+
+- [awesome-neovim](../l/neovim.md) / Editing Support
+
+---
+*Updated: 2026-12-26 | [View live site ↗](https://patrickclery.com/awesomer/r/SunnyTamang~select-undo.nvim/)*
