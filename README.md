@@ -57,13 +57,14 @@
 | [Awesome AI Agents](https://github.com/patrickclery/awesomer/blob/gh-pages/l/ai-agents.md) | A list of AI autonomous agents | 31,493 | +97 |
 | [awesome-nodejs](https://github.com/patrickclery/awesomer/blob/gh-pages/l/nodejs.md) | ⚡ Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSE | 67,944 | +93 |
 | [Awesome Reverse Engineering](https://github.com/patrickclery/awesomer/blob/gh-pages/l/reverse-engineering.md) | Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols. | 2,703 | +71 |
-| [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated. | 5,158 | +32 |
 | [awesome-docker](https://github.com/patrickclery/awesomer/blob/gh-pages/l/docker.md) | 🐳 A curated list of Docker resources and projects | 37,429 | +32 |
+| [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated. | 5,158 | +32 |
 | [awesome-shell](https://github.com/patrickclery/awesomer/blob/gh-pages/l/shell.md) | A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php. | 38,143 | +24 |
 | [awesome-tunneling](https://github.com/patrickclery/awesomer/blob/gh-pages/l/tunneling.md) | List of ngrok, Cloudflare Tunnel, Tailscale, and ZeroTier alternatives and other tunneling software and services. Focus  | 22,165 | +21 |
 | [Awesome local LLM](https://github.com/patrickclery/awesomer/blob/gh-pages/l/local-llm.md) | A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally | 3,175 | +20 |
 | [Awesome Self-Hosted AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/selfhosted-ai.md) | Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech and image generation. | 352 | +19 |
 | [awesome-cto](https://github.com/patrickclery/awesomer/blob/gh-pages/l/cto.md) | A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups | 35,894 | +18 |
+| [Awesome Agent Harness](https://github.com/patrickclery/awesomer/blob/gh-pages/l/agent-harness.md) | An awesome list of Agent Harness engineering resources, including GitHub projects, tools, benchmarks, and practical guid | 2,063 | +18 |
 | [Awesome Cloudflare Self-Hosted](https://github.com/patrickclery/awesomer/blob/gh-pages/l/cloudflare-selfhosted.md) | 🍊☁️ Open-source* apps that replace SaaS product + tools, running in your own Cloudflare account | 1,506 | +18 |
 | [awesome-ai-in-finance](https://github.com/patrickclery/awesomer/blob/gh-pages/l/ai-in-finance.md) | 🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market. | 6,845 | +15 |
 | [awesome-arr](https://github.com/patrickclery/awesomer/blob/gh-pages/l/arr.md) | A collection of *arrs and related stuff. | 4,583 | +14 |
@@ -89,4 +90,4 @@
 | [awesome-nextjs](https://github.com/patrickclery/awesomer/blob/gh-pages/l/nextjs.md) | 📔 📚 A curated list of awesome resources : books, videos, articles about using Next.js (A minimalistic framework for un | 11,100 | -2 |
 
 ---
-*Updated: 2026-12-26 | [View live site ↗](https://patrickclery.com/awesomer/)*
+*Updated: 2026-12-27 | [View live site ↗](https://patrickclery.com/awesomer/)*
