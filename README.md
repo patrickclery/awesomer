@@ -30,15 +30,15 @@
 
 | # | Repo | List | Stars | 7d |
 |---|------|------|-------|----|
-| 1 | [orca](https://github.com/patrickclery/awesomer/blob/gh-pages/r/stablyai~orca.md) | [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | 214,340 | +18,806 |
+| 1 | [orca](https://github.com/patrickclery/awesomer/blob/gh-pages/r/stablyai~orca.md) | [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | 215,260 | +18,806 |
 | 2 | [NOCA](https://github.com/patrickclery/awesomer/blob/gh-pages/r/nvidia~noca.md) | [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | 13,173 | +11,932 |
 | 3 | [t3code](https://github.com/patrickclery/awesomer/blob/gh-pages/r/pingdotgg~t3code.md) | [Awesome local LLM](https://github.com/patrickclery/awesomer/blob/gh-pages/l/local-llm.md) | 112,786 | +7,508 |
 | 4 | [rea](https://github.com/patrickclery/awesomer/blob/gh-pages/r/morluto~rea.md) | [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | 511,202 | +6,835 |
 | 5 | [ui-ux-pro-max-skill](https://github.com/patrickclery/awesomer/blob/gh-pages/r/nextlevelbuilder~ui-ux-pro-max-skill.md) | [awesome-agent-skills](https://github.com/patrickclery/awesomer/blob/gh-pages/l/agent-skills.md) | 172,283 | +6,780 |
 | 6 | [ARTEX](https://github.com/patrickclery/awesomer/blob/gh-pages/r/baarai~artex.md) | [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | 53,221 | +6,210 |
 | 7 | [VoiceStudio](https://github.com/patrickclery/awesomer/blob/gh-pages/r/debpalash~voicestudio.md) | [Awesome Self-Hosted AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/selfhosted-ai.md) | 135,836 | +5,295 |
-| 8 | [skills](https://github.com/patrickclery/awesomer/blob/gh-pages/r/mattpocock~skills.md) | [awesome-agent-skills](https://github.com/patrickclery/awesomer/blob/gh-pages/l/agent-skills.md) | 357,766 | +5,233 |
-| 9 | [ECC](https://github.com/patrickclery/awesomer/blob/gh-pages/r/affaan-m~ecc.md) | [awesome-claude-code](https://github.com/patrickclery/awesomer/blob/gh-pages/l/claude-code.md) | 329,267 | +4,396 |
+| 8 | [skills](https://github.com/patrickclery/awesomer/blob/gh-pages/r/mattpocock~skills.md) | [awesome-agent-skills](https://github.com/patrickclery/awesomer/blob/gh-pages/l/agent-skills.md) | 358,065 | +5,233 |
+| 9 | [ECC](https://github.com/patrickclery/awesomer/blob/gh-pages/r/affaan-m~ecc.md) | [awesome-claude-code](https://github.com/patrickclery/awesomer/blob/gh-pages/l/claude-code.md) | 329,766 | +4,396 |
 | 10 | [awesome-design-md](https://github.com/patrickclery/awesomer/blob/gh-pages/r/voltagent~awesome-design-md.md) | [Awesome Open Source AI](https://github.com/patrickclery/awesomer/blob/gh-pages/l/opensource-ai.md) | 146,527 | +3,864 |
 
 ## All Awesome Lists
