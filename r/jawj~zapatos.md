@@ -1,0 +1,18 @@
+# jawj/zapatos
+
+> Zero-abstraction Postgres for TypeScript: a non-ORM database library
+
+[Home](../README.md) | [View on GitHub ↗](https://github.com/jawj/zapatos) | [Live site ↗](https://patrickclery.com/awesomer/r/jawj~zapatos/)
+
+## Stats
+
+| Stars | 7d | 30d | 90d | Last Commit |
+|-------|----|-----|-----|-------------|
+| 1,403 | +0 | +0 | +1 | 2026-12-30 |
+
+## Found In
+
+- [awesome-postgres](../l/postgres.md) / Language bindings
+
+---
+*Updated: 2026-12-31 | [View live site ↗](https://patrickclery.com/awesomer/r/jawj~zapatos/)*
